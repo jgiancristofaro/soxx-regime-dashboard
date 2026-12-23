@@ -1,7 +1,7 @@
 {
   "meta": {
     "ticker": "SOXX",
-    "generated_at": "2026-12-22T03:25:16Z",
+    "generated_at": "2026-12-23T02:41:05Z",
     "threshold": 60.0,
     "data_source": "price feed (Yahoo/Stooq) (options: historical)",
     "options_live": false
@@ -226,11 +226,11 @@
     "mu_rvol20": 116.8,
     "mu_price": 800.0,
     "mu_date": "2026-12-21",
-    "move": 86.9334,
-    "move_date": "2026-12-21",
-    "tnx": 5.01,
-    "tnx_date": "2026-12-21",
-    "soxx_pcoi": 0.73,
+    "move": 86.8893,
+    "move_date": "2026-12-22",
+    "tnx": 5.011,
+    "tnx_date": "2026-12-22",
+    "soxx_pcoi": 0.74,
     "constituent_corr": 0.828,
     "constituent_n": 15,
     "hm_stress_prob": 0.8198
